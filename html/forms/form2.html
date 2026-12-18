@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application</title>
+</head>
+
+<body>
+    <h3>Job Application</h3>
+    <from>
+        <div>
+            <label>enter the first name</label>
+            <input type="text" name="first_name" required>
+        </div>
+        <div>
+            <label>enter the name</label>
+            <input type="text" name="name" required>
+        </div>
+        <div>
+            <label>enter the email</label>
+            <input type="email" name="email" required>
+        </div>
+        <div>
+            <label>enter the phone number</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" required>
+        </div>
+        <div>
+            <label>enter the address</label>
+            <input type="text" name="address" required>
+        </div>
+        <div>
+            <label>enter the date of birth</label>
+            <input type="date" name="dob" required>
+        </div>
+        <div>
+            <label>enter the gender</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+        </div>
+        <div>
+            <label>enter the password</label>
+            <input type="password" name="password" required>
+        </div>
+        <div>
+            <label>enter the confirm password</label>
+            <input type="password" name="confirm_password" required>
+        </div>
+        <div>
+            <label>upload resume</label>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+        </div>
+    </from>
+
+</body>
+</html>
