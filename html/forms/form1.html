@@ -8,10 +8,20 @@
 <body>
     <h1>Captcha</h1>
     <form>
-        <label>Enter the text you see:</label>
+        <label>Enter the text you see* : <span style="color: rgb(255, 77, 0);">*</span></label>
         <input type="text" name="captcha" required>
-        <button type="submit">Submit</button>   
+        <input type="submit" value="ok">   
         <button type="reset">Reset</button>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <input type=""file" name="file" accept=".jpg, .jpeg, .png, .gif">
+        input type=group name="gender" required>
+        <input type="radio" name="gender" value="male"> Male    
+        <input type="password" name="password" required> 
+        <input type=""range" name="age" min="18" max="100" required>
+        <input type="checkbox" name="terms" required> I
+        <input type="search" name="search" placeholder="Search..." required>
+        <input type="url" name="website" placeholder="https://example.com" required>
         <img src="/html/forms/captcha.php" alt="Captcha Image">
     </form>
 </body>
