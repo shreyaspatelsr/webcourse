@@ -11,19 +11,23 @@
     <from>
         <div>
             <label>enter the first name</label>
-            <input type="text" name="first_name" required>
+            <input type="text" name="first_name" pattern="^[A-Za-z\s]+$" required>
         </div>
         <div>
             <label>enter the name</label>
-            <input type="text" name="name" required>
+            <input type="text" name="name" pattern="^[A-Za-z\s]+$" required>
         </div>
         <div>
             <label>enter the email</label>
-            <input type="email" name="email" required>
+            <input type="email" name="email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" required>
+        </div>
+        <div>
+            <label>enter the age</label>
+            <input type="number" name="age" min="18" max="60" required>
         </div>
         <div>
             <label>enter the phone number</label>
-            <input type="tel" name="phone" pattern="[0-9]{10}" required>
+            <input type="tel" name="phone" pattern="+91[0-9]{10}" required>
         </div>
         <div>
             <label>enter the address</label>
@@ -50,6 +54,18 @@
             <label>upload resume</label>
             <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
         </div>
+        <div>
+            <label>select the skills</label>
+            <select name="skills" multiple required>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+            </select>
+        </div>
+    
+        
     </from>
 
 </body>
